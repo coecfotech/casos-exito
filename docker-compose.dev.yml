@@ -1,0 +1,29 @@
+services:
+  postgres:
+    ports:
+      - "5432:5432"
+
+  strapi:
+    build:
+      context: ./cms
+      dockerfile: Dockerfile
+      target: development
+    environment:
+      NODE_ENV: development
+    command: npm run develop
+    volumes:
+      - ./cms/src:/app/src
+      - ./cms/config:/app/config
+      - ./cms/public/uploads:/app/public/uploads
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      target: development
+    environment:
+      NODE_ENV: development
+    command: npm run dev
+    volumes:
+      - ./frontend/src:/app/src
+      - ./frontend/public:/app/public

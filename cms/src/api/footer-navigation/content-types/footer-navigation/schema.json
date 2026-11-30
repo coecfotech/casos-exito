@@ -1,0 +1,26 @@
+{
+  "kind": "singleType",
+  "collectionName": "footer_navigation",
+  "info": {
+    "singularName": "footer-navigation",
+    "pluralName": "footer-navigations",
+    "displayName": "Footer Navigation",
+    "description": "Nav links and contact info shown in the site footer"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "sections": {
+      "type": "component",
+      "repeatable": true,
+      "component": "footer.navigation-section"
+    },
+    "contact": {
+      "type": "component",
+      "repeatable": false,
+      "component": "footer.contact-info"
+    }
+  }
+}

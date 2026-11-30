@@ -1,0 +1,26 @@
+{
+  "name": "cfo-tech-casos-exito-cms",
+  "private": true,
+  "version": "0.1.0",
+  "description": "CFO Tech Blog CMS powered by Strapi v5",
+  "scripts": {
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "build": "strapi build",
+    "strapi": "strapi"
+  },
+  "dependencies": {
+    "@strapi/provider-upload-aws-s3": "^5.51.0",
+    "@strapi/strapi": "^5.0.0",
+    "pg": "^8.11.3",
+    "pg-connection-string": "^2.6.2",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.0.0",
+    "styled-components": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0 <=22.x.x",
+    "npm": ">=6.0.0"
+  }
+}

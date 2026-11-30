@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_footer_navigation_sections",
+  "info": {
+    "displayName": "Navigation Section",
+    "icon": "layout",
+    "description": "A footer column with a title and list of links"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "links": {
+      "type": "component",
+      "repeatable": true,
+      "component": "footer.navigation-link"
+    }
+  }
+}

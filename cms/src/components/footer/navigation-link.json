@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_footer_navigation_links",
+  "info": {
+    "displayName": "Navigation Link",
+    "icon": "link",
+    "description": "A single footer navigation link"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "url": {
+      "type": "string",
+      "required": true
+    },
+    "isExternal": {
+      "type": "boolean",
+      "default": false
+    },
+    "badge": {
+      "type": "string"
+    }
+  }
+}

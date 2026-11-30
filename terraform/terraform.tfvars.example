@@ -1,0 +1,30 @@
+# Copy this file to terraform.tfvars and fill in your values.
+# Never commit terraform.tfvars — it contains secrets.
+
+# AWS region
+aws_region = "us-east-1"
+
+# GitHub repo in owner/repo format — used to scope the OIDC trust policy
+# Only pushes from the main branch of this repo can trigger deploys
+github_repo = "your-org/cfo-tech-casos-exito"
+
+# VPC CIDR — change if this conflicts with existing VPCs or your VPN range
+# Default is 10.43.0.0/16 (subnets will be /24 slices derived automatically)
+# vpc_cidr = "10.43.0.0/16"
+
+# RDS credentials
+db_user     = "strapi"
+db_password = "CHANGE_ME_strong_password_here"
+
+# CIDR allowed to SSH into the EC2 instance (your office/VPN IP, e.g. 203.0.113.5/32)
+allowed_ssh_cidr = "YOUR.IP.ADDRESS/32"
+
+# Name of an existing EC2 Key Pair in the target AWS account.
+# Leave commented out (null) to disable key-based SSH and rely on SSM Session Manager.
+# ec2_key_pair_name = "my-keypair"
+
+# CIDRs allowed to access the Strapi admin panel (port 1337).
+# Add one entry per authorized IP as "X.X.X.X/32". Do not use 0.0.0.0/0.
+allowed_admin_cidrs = [
+  "YOUR.IP.ADDRESS/32",  # your name / location
+]
