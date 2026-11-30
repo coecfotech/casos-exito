@@ -54,7 +54,7 @@ export default function MobileMenu({ links, ctaLabel, ctaHref }: MobileMenuProps
                 <Link
                   href={link.href}
                   onClick={() => setOpen(false)}
-                  className={`text-base ${link.active ? 'font-bold text-green-cfo' : 'font-medium text-text-primary'}`}
+                  className={`text-base ${link.active ? 'font-bold text-green-cfo' : 'font-medium text-gray-dark'}`}
                   {...(link.external ? { rel: 'noopener' } : {})}
                 >
                   {link.label}
@@ -67,7 +67,7 @@ export default function MobileMenu({ links, ctaLabel, ctaHref }: MobileMenuProps
                           href={item.href}
                           onClick={() => setOpen(false)}
                           rel="noopener"
-                          className="text-sm text-text-primary hover:text-green-cfo"
+                          className="text-sm text-gray-dark hover:text-green-cfo"
                         >
                           {item.label}
                         </a>

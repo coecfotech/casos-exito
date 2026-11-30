@@ -79,7 +79,7 @@ export default function CasesGrid({ cases, lang }: CasesGridProps) {
                 aria-pressed={active}
                 onClick={() => select(key)}
                 className={cn(
-                  'shrink-0 rounded-[20px] border px-6 py-2 text-xs font-bold uppercase transition-colors lg:text-sm',
+                  'shrink-0 rounded-[20px] border px-6 py-[7px] text-xs font-bold uppercase leading-[1.219] transition-colors lg:text-sm',
                   active
                     ? 'border-blue-primary bg-blue-primary text-white'
                     : 'border-chip-blue bg-transparent text-chip-blue hover:bg-blue-soft'

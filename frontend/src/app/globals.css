@@ -12,8 +12,8 @@
 
   body {
     font-family: var(--font-sans);
-    background-color: #F5F5F5;
-    color: #4A4A4A;
+    background-color: #F7F7F7; /* Figma: página */
+    color: #283339; /* Figma: Typo_Black */
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     font-variant-numeric: lining-nums tabular-nums;

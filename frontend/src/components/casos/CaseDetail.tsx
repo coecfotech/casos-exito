@@ -10,7 +10,7 @@ import RichText from './RichText';
 
 function SideTitle({ icon, children }: { icon: string; children: React.ReactNode }) {
   return (
-    <h2 className="flex h-[50px] items-center gap-[10px] border-b border-grey-10 text-xl font-bold text-gray-dark lg:text-2xl">
+    <h2 className="flex h-[50px] items-center gap-[10px] border-b border-grey-10 text-xl font-bold leading-[1.219] text-gray-dark lg:text-2xl">
       <Deco src={icon} className="size-6 shrink-0" />
       <span className="flex-1">{children}</span>
     </h2>
@@ -37,7 +37,7 @@ export default function CaseDetail({ caso, lang }: { caso: CaseStudy; lang: stri
   return (
     <article>
       {/* ───────── Hero ───────── */}
-      <header className="relative isolate overflow-hidden border-b border-grey-30 bg-grey-10 px-[17px] pb-8 pt-[70px] lg:bg-[#f8f8f8] lg:px-0 lg:py-[60px]">
+      <header className="relative isolate overflow-hidden border-b border-grey-30 bg-grey-10 px-[17px] pb-8 pt-[70px] lg:bg-[#f7f7f7] lg:px-0 lg:py-[60px]">
         <div
           className="absolute -right-[369px] -top-[328px] z-0 hidden h-[773px] w-[1071px] items-center justify-center lg:flex"
           aria-hidden="true"
@@ -94,7 +94,7 @@ export default function CaseDetail({ caso, lang }: { caso: CaseStudy; lang: stri
           <div className="flex min-w-0 flex-1 flex-col items-start justify-center gap-3">
             <Link
               href={`/${lang}`}
-              className="inline-flex items-center gap-2 py-4 text-base font-bold text-gray-dark underline decoration-solid underline-offset-2"
+              className="inline-flex items-center gap-2 py-4 text-base font-bold leading-5 text-gray-dark underline decoration-solid underline-offset-2"
             >
               <Deco src="/casos/icon-arrow-left.svg" className="size-6" />
               {t.backHome}
@@ -170,7 +170,7 @@ export default function CaseDetail({ caso, lang }: { caso: CaseStudy; lang: stri
                 className="absolute left-[55px] top-4 hidden size-[98px] md:block"
               />
               <div className="relative flex flex-col md:pl-[88px]">
-                <blockquote className="p-[10px] text-base font-semibold leading-normal text-gray-dark lg:text-[25px] lg:leading-[30px]">
+                <blockquote className="p-[10px] text-base font-semibold leading-[1.219] text-gray-dark lg:text-[25px] lg:leading-[30px]">
                   {caso.quoteText}”
                 </blockquote>
                 <figcaption className="flex items-center gap-[10px] pb-2">

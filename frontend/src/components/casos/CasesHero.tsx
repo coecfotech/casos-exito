@@ -50,7 +50,7 @@ export default function CasesHero({ lang }: { lang: string }) {
         <Deco src="/casos/hero-m-dots.svg" className="absolute left-[251px] top-[218px] z-[5] h-[50.954px] w-[57px] max-w-none" />
       </div>
 
-      <div className="relative z-[4] mx-auto flex w-full max-w-[1192px] flex-col items-start gap-4 lg:flex-row lg:items-center lg:justify-between lg:gap-[120px]">
+      <div className="relative z-[4] mx-auto flex w-full max-w-[1192px] flex-col items-start gap-2 lg:flex-row lg:items-center lg:justify-between lg:gap-[120px]">
         {/* Ilustración (mobile: arriba del título, escalada) */}
         <div className="h-[193px] w-[282px] shrink-0 lg:hidden">
           <div className="origin-top-left scale-[0.5224]">
@@ -58,7 +58,7 @@ export default function CasesHero({ lang }: { lang: string }) {
           </div>
         </div>
         <div className="flex w-full max-w-[541px] shrink-0 flex-col items-start gap-4">
-          <h1 className="w-full text-[31px] font-extrabold leading-normal text-gray-dark md:text-[56px] md:leading-[1.13] lg:w-[643px] lg:max-w-none lg:text-[69px] lg:leading-[78px]">
+          <h1 className="w-full text-[31px] font-extrabold leading-[1.219] text-gray-dark md:text-[56px] md:leading-[1.13] lg:w-[643px] lg:max-w-none lg:text-[69px] lg:leading-[78px]">
             {t.heroTitleA}
             <span className="text-green-cfo">{t.heroTitleB}</span>
           </h1>

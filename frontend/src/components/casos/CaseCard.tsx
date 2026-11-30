@@ -56,7 +56,7 @@ export default function CaseCard({ caso, lang }: CaseCardProps) {
             <Tag variant="industry" compact>{industryLabel(caso.industry, lang)}</Tag>
           </div>
 
-          <p className="line-clamp-3 text-xs text-gray-dark lg:text-sm">{caso.summary}</p>
+          <p className="line-clamp-3 h-[38px] overflow-hidden text-xs leading-[1.219] text-gray-dark lg:h-[50px] lg:text-sm">{caso.summary}</p>
 
           {caso.technologies && caso.technologies.length > 0 && (
             <ul className="flex min-h-[55px] max-h-[55px] flex-wrap content-start gap-1.5 overflow-hidden lg:min-h-[72px] lg:max-h-[72px] lg:gap-2">
@@ -71,7 +71,7 @@ export default function CaseCard({ caso, lang }: CaseCardProps) {
 
         <Link
           href={href}
-          className="mt-auto inline-flex h-[21px] items-center gap-1.5 py-3 text-xs font-bold lg:h-7 lg:gap-2 lg:py-4 lg:text-base text-gray-dark underline decoration-solid underline-offset-2 hover:text-blue-primary"
+          className="mt-auto inline-flex h-[21px] items-center gap-1.5 py-3 text-xs font-bold leading-[15.2px] lg:h-7 lg:gap-2 lg:py-4 lg:text-base lg:leading-5 text-gray-dark underline decoration-solid underline-offset-2 hover:text-blue-primary"
         >
           {t.seeCase}
           <Image src="/casos/icon-chevron-right.svg" alt="" width={24} height={24} aria-hidden="true" className="size-[18px] lg:size-6" />

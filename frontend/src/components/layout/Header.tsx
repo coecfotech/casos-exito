@@ -42,42 +42,41 @@ const NAV_LINKS: NavLink[] = [
 
 export default function Header() {
   return (
-    <header className="sticky top-0 z-50 h-16 bg-white shadow-sm md:h-navbar">
-      <div className="h-full max-w-container mx-auto px-4 md:px-12 lg:px-20 flex items-center justify-between gap-8">
+    <header className="sticky top-0 z-50 h-16 bg-white shadow-[0_2px_4px_rgba(0,0,0,0.2),0_-1px_1px_rgba(0,0,0,0.02)] md:h-[81px] md:border-b md:border-[#e2e8f0] md:shadow-none">
+      <div className="h-full px-4 md:px-10 flex items-center justify-between gap-8">
 
         {/* Logo */}
         <Link href="/" aria-label="CFO Tech — Ir al inicio de casos de éxito" className="shrink-0">
           <Image
             src="/logo_cfo.png"
             alt="CFO Tech — IT Global Services"
-            width={139}
-            height={30}
+            width={167}
+            height={36}
             priority
-            className="object-contain"
-            style={{ width: 139, height: 30 }}
+            className="h-[27.6px] w-auto object-contain md:h-9"
           />
         </Link>
 
         {/* Nav */}
         <nav aria-label="Navegación principal" className="hidden md:flex flex-1 justify-center self-stretch">
-          <ul className="flex items-stretch gap-1">
+          <ul className="flex items-stretch gap-10">
             {NAV_LINKS.map((link) => (
               <li key={link.label} className="group relative flex items-stretch">
                 <Link
                   href={link.href}
                   {...(link.external ? { target: '_self', rel: 'noopener' } : {})}
                   className={[
-                    'flex items-center gap-1 px-4 text-nav transition-colors border-b-[3px]',
+                    'flex items-center gap-1 text-base font-bold leading-5 transition-colors border-b-[6px]',
                     link.active
-                      ? 'text-green-cfo font-bold border-green-cfo'
-                      : 'text-text-primary font-medium border-transparent hover:text-green-cfo',
+                      ? 'text-green-cfo border-green-cfo'
+                      : 'text-gray-dark border-transparent hover:text-green-cfo',
                   ].join(' ')}
                 >
                   {link.label}
                   {link.dropdown && (
                     <svg
                       aria-hidden="true"
-                      className="w-3 h-3 shrink-0 opacity-60 transition-transform duration-200 group-hover:rotate-180"
+                      className="size-4 shrink-0 transition-transform duration-200 group-hover:rotate-180"
                       fill="none"
                       stroke="currentColor"
                       viewBox="0 0 24 24"
@@ -97,7 +96,7 @@ export default function Header() {
                           href={item.href}
                           target="_self"
                           rel="noopener"
-                          className="block px-5 py-2.5 text-nav text-text-primary hover:text-green-cfo hover:bg-gray-50 transition-colors whitespace-nowrap"
+                          className="block px-5 py-2.5 text-sm font-medium text-gray-dark hover:text-green-cfo hover:bg-gray-50 transition-colors whitespace-nowrap"
                         >
                           {item.label}
                         </a>
@@ -115,7 +114,7 @@ export default function Header() {
           href="https://cfotechlatam.com/contacto.html"
           target="_self"
           rel="noopener"
-          className="hidden md:inline-flex items-center shrink-0 bg-green-cfo text-white text-nav font-semibold px-5 py-2.5 rounded-lg hover:opacity-90 transition-opacity"
+          className="hidden md:inline-flex items-center justify-center shrink-0 bg-green-cfo text-white text-base font-bold leading-5 px-6 py-4 rounded-lg hover:opacity-90 transition-opacity"
         >
           Hablemos de tu proyecto
         </Link>

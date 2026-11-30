@@ -118,11 +118,11 @@ export default async function Footer() {
 
       {/* ── Carrusel logos clientes ───────────────────────────────── */}
       <section
-        className="border-y border-grey-30 bg-white py-[50px] lg:border-t-0 lg:border-gray-100 lg:py-12"
+        className="border-y border-grey-30 bg-white py-[50px] lg:py-12"
         aria-label="Empresas que confían en CFO Tech"
       >
         <div className="max-w-container mx-auto px-[17px] md:px-12 lg:px-20">
-          <p className="mx-auto mb-10 w-[286px] text-center text-2xl font-bold leading-7 tracking-[-1.44px] text-[#131126] lg:mb-8 lg:w-auto lg:text-section-h2 lg:tracking-normal lg:text-[#1B2A3B]">
+          <p className="mx-auto mb-10 w-[286px] text-center text-2xl font-bold leading-7 tracking-[-1.44px] text-[#131126] lg:mb-8 lg:w-auto lg:text-section-h2 lg:tracking-normal lg:text-[#131126]">
             Algunas de las empresas que confían en nosotros
           </p>
           <div
